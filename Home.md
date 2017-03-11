@@ -20,7 +20,7 @@ citation : [Kakrana, A., Hammond, R., Patel, P., Nakano, M. & Meyers, B. C. sPAR
 numpy - http://www.numpy.org/    
 scipy - http://www.scipy.org/   
 
-Both 'numpy' and 'scipy' may easily be installed using (Python) PIP. Check this [page](https://pip.pypa.io/en/stable/installing.html) on how to install PIP. https://pip.pypa.io/en/stable/installing.html    
+Both 'numpy' and 'scipy' may easily be installed using (Python) `PIP`. Check this [page](https://pip.pypa.io/en/stable/installing.html) on how to install `PIP`. https://pip.pypa.io/en/stable/installing.html    
 
 
 Please contact author [here] (https://github.com/atulkakrana/sPARTA/issues) for any further questions or issues
